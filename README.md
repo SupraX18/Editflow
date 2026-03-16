@@ -1,73 +1,49 @@
-# Welcome to your Lovable project
+# EditFlow — Professional Video Editing Studio
+
+High-end video editing for creators and brands who demand quality. Reels, YouTube, Ads, and Motion Graphics.
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This project is a professional video editing studio showcase built with modern web technologies.
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- Modern UI with Tailwind CSS
+- Responsive design
+- Interactive components with Radix UI and shadcn/ui
+- Animations with Framer Motion
 
-**Use Lovable**
+## Technologies
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- **Vite**: Next-generation frontend tooling
+- **TypeScript**: Typed JavaScript for better development experience
+- **React**: A JavaScript library for building user interfaces
+- **shadcn/ui**: Reusable components built with Radix UI and Tailwind CSS
+- **Tailwind CSS**: A utility-first CSS framework
 
-Changes made via Lovable will be committed automatically to this repo.
+## Getting Started
 
-**Use your preferred IDE**
+To run the project locally, follow these steps:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+1.  **Clone the repository**:
+    ```sh
+    git clone https://github.com/SupraX18/Editflow.git
+    ```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+2.  **Install dependencies**:
+    ```sh
+    npm install
+    ```
 
-Follow these steps:
+3.  **Start the development server**:
+    ```sh
+    npm run dev
+    ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Development
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+-   `npm run dev`: Start the development server.
+-   `npm run build`: Build the production application.
+-   `npm run lint`: Run ESLint to check for code quality issues.
+-   `npm run preview`: Preview the production build locally.
+-   `npm run test`: Run the test suite.
